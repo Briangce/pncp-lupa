@@ -1,0 +1,21 @@
+name: Interesse em patrocinar
+description: Solicite contato sobre a manutenção pública do PNCP Lupa.
+title: "Interesse em patrocínio"
+body:
+  - type: markdown
+    attributes:
+      value: "Este tópico é público. Não informe CPF, e-mail, dados bancários, chave Pix ou documentos."
+  - type: textarea
+    id: context
+    attributes:
+      label: Contexto
+      description: "Se desejar, descreva em termos gerais como o projeto é usado pela sua equipe."
+    validations:
+      required: false
+  - type: checkboxes
+    id: contact
+    attributes:
+      label: Contato
+      options:
+        - label: Quero receber orientações para conversar sobre o patrocínio por um canal privado.
+          required: true
