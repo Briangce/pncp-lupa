@@ -1,0 +1,21 @@
+name: Interesse no boletim do PNCP
+description: Solicite contato sobre o piloto de quatro edições semanais.
+title: "Interesse em receber o boletim do PNCP"
+body:
+  - type: markdown
+    attributes:
+      value: "Este formulário é público. Informe apenas seu recorte de busca. Dados de contato ou pagamento serão combinados em particular."
+  - type: input
+    id: categoria
+    attributes:
+      label: Categoria de interesse
+      placeholder: Limpeza e conservação
+    validations:
+      required: true
+  - type: input
+    id: estados
+    attributes:
+      label: Até dois estados
+      placeholder: SP e MG
+    validations:
+      required: true

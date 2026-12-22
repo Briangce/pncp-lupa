@@ -17,6 +17,10 @@ as condições oficiais antes de agir.
 
 [Abrir a documentação da API](https://pncp.gov.br/api/consulta/swagger-ui/index.html)
 
+## Boletim semanal
+
+[Veja uma amostra do boletim do PNCP](boletins/README.md) para quem prefere receber uma triagem pronta por setor e estado.
+
 ## Patrocine a manutenção
 
 O código está disponível sob licença MIT. Empresas e equipes que queiram
